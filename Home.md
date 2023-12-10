@@ -143,104 +143,122 @@ Tome nota:
 
 - 15 PCs Windows com uma placa de rede para conexão Fast Ethernet (PT-HOST-NM-1CFE).
 - 5 notebooks Windows com uma placa de rede sem fio (Wi-Fi).
-- 1 Switch com no mínimo 15 portas para conexão Fast Ethernet (PT-SWITCH-NM-1CFE).
-- 2 Access Point com uma porta para conexão Fast Ethernet (PT-REPEATER-NM-1CFE).
-- 1 Roteador com no mínimo quatro placas de rede para conexão Fast Ethernet (PT-ROUTER-NM-1CFE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
+- 1 Switch com no mínimo 17 portas para conexão Fast Ethernet (PT-SWITCH-NM-1CFE).
+- 2 Wireless Router.
+- 1 Servidor DHCP e FTP.
 
-Observe novamente que todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet.
-
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos-2.png" alt="Dispositivos da rede do novo prédio" />
+O padrão dos dispositivos atuais é Gigabit, porém iremos trabalhar com o padrão fornecido pela Cisco, mas isso acontecerá somente na simulação. Pois para uma comunicação mais veloz deve se usar Gigabit.
 
 ## Configuração dos Dispositivos
 
-A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os wireless routers desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi, conforme decidido pelo proprietário da empresa EHNOIS.
+![2023-12-10_14h56_36](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/f8cc07df-dfac-42f0-bba2-7d214f30bfd5)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/topologia-2.png" alt="Topologia da rede do novo prédio" />
+Os computadores (PC) na rede de classe A foram configurados para a rede 9.0.0.0/24, com os IPs dinamicos partindo do 9.0.0.4 até 510 endereços disponíveis.
 
-Os computadores (PC) na rede de classe A foram configurados para a rede 10.0.1.0/24, com os IPs de 10.0.1.3 a 10.0.1.17:
+![2023-12-10_15h03_10](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/a95e33a9-e9dd-480c-9e10-789db882bdad)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-a-2.png" alt="Endereçamento da rede de classe A do novo prédio" />
+Para os notebooks, de classe B, duas redes foram criadas: 130.50.0.0/16 para a primeira sala e a rede 131.50.0.0/15 para a segunda sala. Veja um exemplo de configuração de IP em cada uma das redes:
+![2023-12-10_15h05_22](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/751e9707-dc22-4cc6-85d8-9991682d36f2)
+![2023-12-10_15h05_34](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/c2e5d151-4963-4722-aeb9-62e1277d951c)
 
-Para os notebooks, de classe B, duas redes foram criadas: 172.16.1.0/24 para a sala de reunião 1 e a rede 172.17.1.0/24 para a sala de reunião 2. Veja um exemplo de configuração de IP em cada uma das redes:
+A autenticação dos notebooks nessas redes pela configuração dos wireless router, sendo um deles destinado para cada sala. Na primeira sala, a configuração foi:
+![2023-12-10_15h07_26](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/a44574c8-3a0b-4e99-9cca-7bea4b7ebe05)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b1-2.png" alt="Endereçamento da rede de classe B" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b2-2.png" alt="Endereçamento da rede de classe B" />
+Já na segunda sala:
+![2023-12-10_15h07_40](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/820174c5-e3ca-4a22-a12a-0b870b66149c)
 
-A autenticação dos notebooks nessas redes deu-se pela configuração dos wireless routers, sendo um deles destinado para cada sala de reunião. Na sala 1, a configuração foi:
-
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/wireless-sala-1-2.png" alt="Configuração de wireless router" />
-
-Já na sala de reunião 2, temos:
 
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/wireless-sala-2-2.png" alt="Configuração de wireless router" />
 
-A fim de interconectar as três redes, foi usado um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
+A fim de interconectar as duas redes, foi utilizado o gateway. Seguindo a configuração a seguir:
+Gateway classe A do prédio 2:
+![2023-12-10_15h13_25](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/732a226e-118c-475a-a2d4-abea807a4373)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router1-2.png" alt="Configuração do roteador do novo prédio" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router2-2.png" alt="Configuração do roteador do novo prédio" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router3-2.png" alt="Configuração do roteador do novo prédio" />
+Rede entre os gateways, gateway prédio 2:
+![2023-12-10_15h13_31](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/d8807527-1e7c-4a32-9fae-6225b8492917)
 
-### Conectando a filial à Internet e à Matrix
+Tabela Rip do Gateway do prédio 2:
+![2023-12-10_15h13_41](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/b0b30fcf-fe77-4376-bc27-65e5bfdb503b)
 
-A interligação da filial com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
+Gateway classe A prédio 1:
+![2023-12-10_15h13_53](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/d240a917-308f-4b5f-bfae-b45485e687c8)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router4-2.png" alt="Configuração do roteador do novo prédio" />
+Gateway classe B prédio 1:
+![2023-12-10_15h13_58](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/3005babd-f15c-40ec-9b4f-cc6df57c11a8)
 
-E na placa de rede do roteador do provedor conectada a filial:
+Gateway classe B prédio 1:
+![2023-12-10_15h14_02](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/df871a43-902d-4cef-8bf4-237b79d4467a)
 
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router-provedor1-2.png" alt="Configuração do roteador do novo prédio" />
+Rede entre os gateways, gateway prédio 1:
+![2023-12-10_15h14_06](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/6baed074-193d-4284-af29-930b8ce931f4)
 
-A interligação da matrix com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
-
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router5-2.png" alt="Configuração do roteador do novo prédio" />
-
-E na placa de rede do roteador do provedor conectada a matrix:
-
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router-provedor2-2.png" alt="Configuração do roteador do novo prédio" />
-
-Para permitir a comunicação entre a matrix e a filial, é preciso adicionar as rotas no roteador da matrix, da filial e do provedor.
-
-- Na matrix
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas1-2.png" alt="Configuração das rotas na matrix" />
-
-- Na filial
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas2-2.png" alt="Configuração das rotas no novo prédio" />
-
-- No provedor
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas3-2.png" alt="Configuração das rotas no provedor" />
+Tabela RIP gateway prédio 1:
+![2023-12-10_15h19_39](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/e4d31b95-5fe9-429a-9254-27fb840a2e85)
 
 ## Testes e Validação
 
-Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. Foi utilizada a máquina 10.0.1.6 (PC D1 do Prédio 2) para testar a conexão com as máquinas na rede da filial e com uma máquina do prédio principal. Os resultados desses teste são mostrados abaixo:
+Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. Foi utilizada a máquina 10.0.1.3 do prédio 1 para testar a conexão com as máquinas das outras redes e com uma máquina do prédio principal. Os resultados desses teste são mostrados abaixo:
+PC PRÉDIO 2
+PINGA WIFI 1
+PINGA WIFI 2
+PING PC A PRÉDIO 1
+PING PC B PRÉDIO 1
+PING PC C PRÉDIO 1
+FTP PRÉDIO CLASSE C COM PRÉDIO 2 CLASSE A
 
-- Teste com os computadores do novo prédio
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping1-2.png" alt="Teste de conexão com o comando ping" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping2-2.png" alt="Teste de conexão com o comando ping" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping3-2.png" alt="Teste de conexão com o comando ping" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping4-2.png" alt="Teste de conexão com o comando ping" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping5-2.png" alt="Teste de conexão com o comando ping" />
+- Ping Laptop da primeira sala para o PC do prédio 2:
+![2023-12-10_15h32_11](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/a904ea7a-ff87-4e15-b528-0026752599c1)
 
-- Teste com os notebooks do novo prédio
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping6-2.png" alt="Teste de conexão com o comando ping" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping7-2.png" alt="Teste de conexão com o comando ping" />
+- Ping do PC do prédio 2 para a primeira sala de wi-fi:
+![2023-12-10_15h29_01](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/ebec9cc4-9ec0-4b3e-bfce-f21027d233ec)
+Verificamos que pingar do PC do prédio 2 não é viável.
 
-- Teste com um host do prédio principal
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8-2.png" alt="Teste de conexão com o comando ping" />
+- Ping do PC do prédio 2 para rede Classe A do prédio 1:
+![2023-12-10_15h35_17](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/67230da8-f6b1-49bd-8499-47bb8a50405e)
+
+- Ping do PC do prédio 2 para rede Classe B do prédio 1:
+![2023-12-10_15h36_35](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/fdac8925-6d57-4fbe-9bef-63a91a0ca07b)
+
+- Ping do PC do prédio 2 para rede Classe C do prédio 1:
+![2023-12-10_15h38_00](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/1ca58657-71d9-4e7a-b0cd-01e0a08f92c4)
+
+- FTP do PC do prédio 2
+![2023-12-10_15h40_33](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/c79c2ec5-9b9a-432e-af0c-fbfb753c5446)
+
+- Verifição do recebimento do arquivo no servidor
+![2023-12-10_15h42_03](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/870a6927-591d-4198-87c8-957622cdbdfd)
+
+- Fazer o requerimento na rede classe C do prédio 1 do arquivo recentemente enviado ao servidor:
+![2023-12-10_15h45_48](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/823ac05a-0e8e-4374-aecc-63fdc1c6f990)
+
 
 #### No modo simulação do Packet Tracer:
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador1-2.gif" alt="Teste de conexão com o modo simulação" />
-<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2-2.gif" alt="Teste de conexão com o modo simulação" />
+Simulação da primeira sala wifi com PC prédio 2:
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/1adc70be-62ec-4cff-9557-c1bb2e7084cf
+
+Simulação da primeira sala wifi com PC da rede classe C do prédio 1:
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/45565644-f05d-4b8b-9d08-f42ec230d919
+
+Simulação da primeira sala wifi com PC da rede classe B do prédio 1:
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/4974a8d5-4d45-4b32-aa6f-04965f0961d1
+
+Simulação da primeira sala wifi com PC da rede classe A do prédio 1:
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/87a3dd8e-90c2-4467-ad5d-9515774054c7
+
+
 
 ## Resultados e Conclusões
 
-Os testes mostraram que a configuração das duas redes está funcionando bem. Não houve perda de dados e o tempo de resposta foi sempre rápido. Isso significa que a configuração de roteamento e interconexão entre as redes foi feita corretamente. O único problema foi que eu não consegui fazer com que os notebooks do novo prédio se conectem com os demais hosts da rede.
+Os testes indicaram que a configuração de ambas as redes está operando de maneira satisfatória, sem ocorrência de perda de dados e com tempos de resposta consistentemente rápidos. Isso evidencia que a implementação do roteamento e da interconexão entre as redes foi executada com sucesso. A única questão identificada está relacionada à incapacidade de estabelecer a conexão dos notebooks do novo prédio com os demais hosts da rede.
 
-O fato de as redes diferentes estarem funcionando sem muitos problemas mostra que a simulação e configuração realizadas foram eficazes. Isso também foi uma experiência prática valiosa.
+A eficácia das simulações e configurações realizadas fica evidenciada pelo funcionamento sem grandes contratempos das redes distintas. Essa experiência prática representou um aprendizado valioso.
 
 O projeto final ficou assim:
-<img width="800" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/projeto-final.png" alt="Projeto final" />
+![2023-12-10_16h31_59](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/0a4583ed-a572-4aca-98a5-15f845176046)
 
 # Anexos
 
-[Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)<br>
-[Arquivo do Projeto - Parte 2](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte2.pkt)
