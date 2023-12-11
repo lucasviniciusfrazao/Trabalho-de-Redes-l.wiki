@@ -46,7 +46,7 @@ Tome nota:
 
 O padrão dos dispositivos atuais é Gigabit, porém iremos trabalhar com o padrão fornecido pela Cisco, mas isso acontecerá somente na simulação. Pois para uma comunicação mais veloz deve se usar Gigabit.
 
-![print1](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/ea557f64-096d-41a3-befc-e7a2d0c35407)
+![Imagem 1](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/1.png)
 
 
 ## Configuração dos Dispositivos
