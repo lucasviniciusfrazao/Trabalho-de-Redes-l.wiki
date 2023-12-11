@@ -123,15 +123,19 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 #### No modo simulação do Packet Tracer: <br>
 
-[![Vídeo 1](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video1.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video1.mp4)
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/899132a8-9108-4f9b-9a09-8c936bb8dc2a
-
-
-[![Vídeo 2](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video2.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video2.mp4)
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/b5a26829-0b2e-46b0-8a77-f204731d1c76
 
 
-[![Vídeo 3](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video3.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video3.mp4)
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/2c8a3702-45ab-4648-9622-cfd14e24d855
+
+
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/5f9e49c8-689a-40e2-bdd3-8f8adc9575ad
+
+
+
 
 ## Resultados e Conclusões
 
@@ -270,21 +274,23 @@ Verificamos que pingar do PC do prédio 2 não é viável.
 #### No modo simulação do Packet Tracer:
 Simulação da primeira sala wifi com PC prédio 2:
 
-[![Vídeo 4](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video4.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video4.mp4)
+
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/0ade6199-a0ae-4262-ab1b-93a68366b816
+
+
 
 Simulação da primeira sala wifi com PC da rede classe C do prédio 1:
 
-[![Vídeo 5](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video5.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video5.mp4)
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/8a0915a4-bf53-4cf9-84d0-24a60faa7f51
 
 Simulação da primeira sala wifi com PC da rede classe B do prédio 1:
 
-[![Vídeo 6](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video6.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video6.mp4)
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/513d3ea9-3253-4485-966a-38345b2dc639
+
 
 Simulação da primeira sala wifi com PC da rede classe A do prédio 1:
 
-[![Vídeo 7](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video7.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video7.mp4)
-
-
+https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/dd4236e5-9672-4cd2-9b3b-f6ffb4cf0826
 
 ## Resultados e Conclusões
 
@@ -293,6 +299,7 @@ Os testes indicaram que a configuração de ambas as redes está operando de man
 A eficácia das simulações e configurações realizadas fica evidenciada pelo funcionamento sem grandes contratempos das redes distintas. Essa experiência prática representou um aprendizado valioso.
 
 O projeto final ficou assim:
+
 ![Imagem 40](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/40.png)
 
 # Anexos
