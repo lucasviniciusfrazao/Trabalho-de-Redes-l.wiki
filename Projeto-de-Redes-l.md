@@ -233,7 +233,7 @@ Assim como na primeira parte deste projeto o comando ping foi utilizado para tes
 
 - Ping Laptop da primeira sala para o PC do prédio 2:
 
-![Imagem 32](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/30.png)
+![Imagem 32](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/32.png)
 
 - Ping do PC do prédio 2 para a primeira sala de wi-fi:
 
