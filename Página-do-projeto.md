@@ -123,7 +123,7 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 #### No modo simulação do Packet Tracer: <br>
 
-![Vídeo 1](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video1.mp4)
+(https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video1.mp4)
 
 
 [![Vídeo 2](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video2.mp4)](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video2.mp4)
