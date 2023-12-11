@@ -123,16 +123,14 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 #### No modo simulação do Packet Tracer: <br>
 
-
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/b5a26829-0b2e-46b0-8a77-f204731d1c76
-
+![Vídeo 1](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video1.gif)
 
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/2c8a3702-45ab-4648-9622-cfd14e24d855
+![Vídeo 2](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video2.gif)
 
 
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/5f9e49c8-689a-40e2-bdd3-8f8adc9575ad
+![Vídeo 3](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video3.gif)
 
 
 
@@ -274,23 +272,21 @@ Verificamos que pingar do PC do prédio 2 não é viável.
 #### No modo simulação do Packet Tracer:
 Simulação da primeira sala wifi com PC prédio 2:
 
-
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/0ade6199-a0ae-4262-ab1b-93a68366b816
-
+![Vídeo 4](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video4.gif)
 
 
 Simulação da primeira sala wifi com PC da rede classe C do prédio 1:
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/8a0915a4-bf53-4cf9-84d0-24a60faa7f51
+![Vídeo 5](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video5.gif)
 
 Simulação da primeira sala wifi com PC da rede classe B do prédio 1:
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/513d3ea9-3253-4485-966a-38345b2dc639
+![Vídeo 6](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video6.gif)
 
 
 Simulação da primeira sala wifi com PC da rede classe A do prédio 1:
 
-https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/assets/104036614/dd4236e5-9672-4cd2-9b3b-f6ffb4cf0826
+![Vídeo 7](https://github.com/lucasviniciusfrazao/Trabalho-de-Redes-l/blob/main/video7.gif)
 
 ## Resultados e Conclusões
 
